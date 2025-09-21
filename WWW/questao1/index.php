@@ -12,3 +12,6 @@ echo "\nFrutas em ordem alfabética:\n";
 foreach ($frutas as $f) {
     echo "- $f\n";
 }
+
+//https://www.udemy.com/course/modern-php/?couponCode=KEEPLEARNINGBR
+//curso usado para este trabalho maquinifico
